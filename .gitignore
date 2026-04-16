@@ -1,0 +1,14 @@
+# Sensitive files
+go-backend/serviceAccountKey.json
+*.env
+*.key
+*.json
+
+# Dependencies
+node_modules/
+go-backend/server.exe
+
+# Build outputs
+dist/
+build/
+
